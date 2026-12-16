@@ -2,20 +2,20 @@
 {
   "files": [
     {
-      "name": "Firefox",
-      "logo_link": "https://example.com/firefox.png",
-      "download_link": "https://example.com/firefox.zip",
+      "name": "SCape",
+      "logo_link": "https://raw.githubusercontent.com/mbosafran11-bit/Scape1/refs/heads/main/scape-mod/src/main/resources/assets/scape/icon.png",
+      "download_link": "https://github.com/mbosafran11-bit/Scape1/actions/runs/49478500958/artifacts/16849499488",
       "version": "1.0.0",
-      "creator": "Mozilla",
-      "publisher": "Mozilla"
+      "creator": "Samirjod12",
+      "publisher": "Smods"
     },
     {
-      "name": "VLC Media Player",
-      "logo_link": "https://example.com/vlc.png",
-      "download_link": "https://example.com/vlc.zip",
-      "version": "3.0.0",
-      "creator": "VideoLAN",
-      "publisher": "VideoLAN"
+      "name": "SSkin",
+      "logo_link": "https://raw.githubusercontent.com/mbosafran11-bit/SSkin/refs/heads/main/public/assets/aistudio/SSkin_MOD_Minecraft_Logo_e6b7862a.png?token=GHSAT0AAAAAAEUD464DVFUNNSVVXVXPHNXK2ZCHYPA",
+      "download_link": "https://github.com/mbosafran11-bit/SSkin/actions/runs/49462943400/artifacts/16843771519",
+      "version": "1.0.0",
+      "creator": "Samirjod12",
+      "publisher": "Smods"
     }
   ]
 }
