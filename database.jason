@@ -1,0 +1,21 @@
+
+{
+  "files": [
+    {
+      "name": "Firefox",
+      "logo_link": "https://example.com/firefox.png",
+      "download_link": "https://example.com/firefox.zip",
+      "version": "1.0.0",
+      "creator": "Mozilla",
+      "publisher": "Mozilla"
+    },
+    {
+      "name": "VLC Media Player",
+      "logo_link": "https://example.com/vlc.png",
+      "download_link": "https://example.com/vlc.zip",
+      "version": "3.0.0",
+      "creator": "VideoLAN",
+      "publisher": "VideoLAN"
+    }
+  ]
+}
